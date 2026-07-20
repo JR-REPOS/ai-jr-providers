@@ -16,5 +16,6 @@ export default defineConfig({
       { find: /^@$/, replacement: src },
     ],
   },
+  base: '/ai-jr-providers/',
   server: { host: true, port: 5173 },
 });
