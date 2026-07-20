@@ -64,17 +64,19 @@ export function ProvidersPage() {
         </div>
       </header>
       <div className="page">
-        <div style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
-          <div style={{ flex: 1, position: 'relative' }}>
-            <Search size={16} style={{ position: 'absolute', left: 10, top: 12, color: 'var(--text-dim)' }} />
-            <Input style={{ paddingLeft: 34 }} placeholder="Search providers..." value={query} onChange={(e) => setQuery(e.target.value)} />
+        {(!loading && visible.length === 0) ? null : (
+          <div style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
+            <div style={{ flex: 1, position: 'relative' }}>
+              <Search size={16} style={{ position: 'absolute', left: 10, top: 12, color: 'var(--text-dim)' }} />
+              <Input style={{ paddingLeft: 34 }} placeholder="Search providers..." value={query} onChange={(e) => setQuery(e.target.value)} />
+            </div>
+            <Select value={sort} onChange={(e) => setSort(e.target.value)} style={{ width: 120 }}>
+              <option value="name">Name</option>
+              <option value="recent">Recent</option>
+              <option value="type">Type</option>
+            </Select>
           </div>
-          <Select value={sort} onChange={(e) => setSort(e.target.value)} style={{ width: 120 }}>
-            <option value="name">Name</option>
-            <option value="recent">Recent</option>
-            <option value="type">Type</option>
-          </Select>
-        </div>
+        )}
 
         {loading ? (
           Array.from({ length: 4 }).map((_, i) => (
