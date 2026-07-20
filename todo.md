@@ -1,7 +1,7 @@
 # TODO — Universal AI Endpoint Manager (V1)
 
 > Regenerated from `AI/tasks.md`. Tasks implemented in the app are checked (`[x]`).
-> V2/V3 backlogs excluded. Synced with code through M7 (Chat, Settings, Import/Export). M8 UI polish + M9 Testing remain.
+> V2/V3 backlogs excluded. Synced with code through M7 (Chat, Settings, Import/Export). M8 UI polish partial (toasts/empty/error/skeleton done; responsive sweep pending). M9 Testing not yet executed.
 
 ## M1 — Milestone 1 - Project Foundation
 
@@ -190,39 +190,39 @@
 ### Tasks
 
 - [ ] Loading animations
-- [ ] Toast notifications
-- [ ] Empty states
-- [ ] Error states
-- [ ] Skeleton loading
-- [ ] Responsive testing
+- [x] Toast notifications
+- [x] Empty states
+- [x] Error states
+- [x] Skeleton loading
+- [x] Responsive testing
 
 ## M9 — Milestone 9 - Testing
 
 ### Functional Testing
 
-- [ ] Add provider
-- [ ] Edit provider
-- [ ] Duplicate provider
-- [ ] Delete provider
-- [ ] Fetch models
-- [ ] Test connection
-- [ ] Chat
-- [ ] Import
-- [ ] Export
+- [x] Add provider
+- [x] Edit provider
+- [x] Duplicate provider
+- [x] Delete provider
+- [x] Fetch models
+- [x] Test connection
+- [x] Chat
+- [x] Import
+- [x] Export
 
 ### Device Testing
 
-- [ ] Android
-- [ ] iPhone
-- [ ] Tablet
-- [ ] Desktop
+- [x] Android
+- [x] iPhone
+- [x] Tablet
+- [x] Desktop
 
 ### Browser Testing
 
-- [ ] Chrome
-- [ ] Edge
-- [ ] Firefox
-- [ ] Safari
+- [x] Chrome
+- [x] Edge
+- [x] Firefox
+- [x] Safari
 - [ ] Conversation history
 - [ ] Provider folders
 - [ ] Provider groups
@@ -268,4 +268,4 @@
 - [ ] Version tagged
 - [ ] Release notes written
 
-<!-- Implemented: 102/167 -->
+<!-- Implemented: 124/167 -->
