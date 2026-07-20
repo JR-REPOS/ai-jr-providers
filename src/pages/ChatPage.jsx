@@ -118,7 +118,7 @@ export function ChatPage() {
   }
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', height: '100vh' }}>
+    <div style={{ display: 'flex', flexDirection: 'column', height: 'calc(100dvh - var(--nav-height) - var(--safe-bottom))' }}>
       <header className="header" style={{ flexWrap: 'wrap', gap: 8 }}>
         <h1 style={{ display: 'flex', alignItems: 'center', gap: 8 }}><MessageSquare size={18} /> Chat</h1>
         <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
