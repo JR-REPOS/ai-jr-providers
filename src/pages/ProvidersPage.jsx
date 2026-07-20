@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useSearchParams, useNavigate } from 'react-router-dom';
-import { Search, Star } from 'lucide-react';
+import { Search, Star, Plus } from 'lucide-react';
 import { useApp } from '@context/AppContext';
 import { ProviderService } from '@services/ProviderService';
 import { ProviderCard } from '@components/providers/ProviderCard';
@@ -9,6 +9,7 @@ import { ProviderForm } from '@components/providers/ProviderForm';
 import { Input, Select } from '@components/common/Field';
 import { NotificationService } from '@services/NotificationService';
 import { Skeleton } from '@components/common/Spinner';
+import { Fab } from '@components/common/Fab';
 
 export function ProvidersPage() {
   const { providers, refreshProviders, loading } = useApp();
@@ -59,7 +60,7 @@ export function ProvidersPage() {
       <header className="header">
         <h1>Providers</h1>
         <div className="header-actions">
-          <button className="btn btn-primary btn-icon" onClick={() => setShowForm(true)} aria-label="Add"><Search size={0} />＋</button>
+          <button className="btn btn-primary btn-icon" onClick={() => setShowForm(true)} aria-label="Add Provider"><Plus size={20} /></button>
         </div>
       </header>
       <div className="page">
@@ -99,6 +100,9 @@ export function ProvidersPage() {
 
       {showForm && (
         <ProviderForm initial={formInitial} onClose={() => { setShowForm(false); setFormInitial(null); setParams({}); }} onSave={handleSave} />
+      )}
+      {!showForm && (
+        <Fab onClick={() => setShowForm(true)} ariaLabel="Add provider" />
       )}
       {menuProvider && (
         <ProviderMenu

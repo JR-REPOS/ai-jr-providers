@@ -109,7 +109,7 @@ async function streamSSE(res, onToken) {
   const decoder = new TextDecoder();
   let buffer = '';
   let full = '';
-  while (true) {
+  for (;;) {
     const { done, value } = await reader.read();
     if (done) break;
     buffer += decoder.decode(value, { stream: true });

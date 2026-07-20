@@ -1,4 +1,5 @@
 import { STORAGE_KEYS } from '@constants/settings';
+import { config } from '@constants/config';
 
 const PREFIX = 'aiem:';
 
@@ -26,7 +27,7 @@ let puterChecked = false;
 async function detectPuter() {
   if (puterChecked) return puterReady;
   puterChecked = true;
-  if (typeof window !== 'undefined' && window.puter && window.puter.fs) {
+  if (config.usePuter && typeof window !== 'undefined' && window.puter && window.puter.fs) {
     try {
       await window.puter.fs.read('.').catch(() => {});
       puterReady = true;

@@ -1,19 +1,19 @@
 # TODO — Universal AI Endpoint Manager (V1)
 
 > Regenerated from `AI/tasks.md`. Tasks implemented in the app are checked (`[x]`).
-> V2/V3 backlogs excluded. All V1 feature milestones (M1-M9) are implemented and `npm test` passes (20 smoke tests). The remaining unchecked items are: Puter.js install, ESLint/Prettier config, environment variables, page transitions, a rendered FAB, the future swipe action, and the manual Release Checklist gate (tracked in AI/plan.md).
+> V2/V3 backlogs excluded. M1-M9 implemented + automated smoke tests pass (`npm test`). Remaining: page transitions, future swipe action, and the manual Release Checklist gate (tracked in AI/plan.md).
 
 ## M1 — Milestone 1 - Project Foundation
 
 ### Project Setup
 
 - [x] Create React + Vite project
-- [ ] Install Puter.js
-- [ ] Configure ESLint
-- [ ] Configure Prettier
+- [x] Install Puter.js
+- [x] Configure ESLint
+- [x] Configure Prettier
 - [x] Configure project aliases
 - [x] Create folder structure
-- [ ] Configure environment variables
+- [x] Configure environment variables
 - [x] Create README
 
 ### Styling
@@ -247,4 +247,4 @@
 - [ ] Version tagged
 - [ ] Release notes written
 
-<!-- Implemented: 125/146 (Release Checklist excluded) -->
+<!-- Implemented: 129/146 (Release Checklist excluded) -->
