@@ -8,6 +8,7 @@ import { Button } from '@components/common/Button';
 import { NotificationService } from '@services/NotificationService';
 import { formatLatency, formatRelativeTime } from '@utils/format';
 import { getProviderType } from '@constants/providerTypes';
+import { ModelManager } from '@components/providers/ModelManager';
 
 export function ProviderDetailsPage() {
   const { id } = useParams();
@@ -77,13 +78,7 @@ export function ProviderDetailsPage() {
         </div>
 
         <div className="card">
-          <h3 style={{ marginTop: 0 }}>Models ({provider.availableModels?.length || 0})</h3>
-          {(provider.availableModels || []).map((m) => (
-            <div key={m.id} className="badge" style={{ margin: '0 6px 6px 0' }}>{m.name}</div>
-          ))}
-          {(!provider.availableModels || provider.availableModels.length === 0) && (
-            <div className="empty-state">No models fetched yet.</div>
-          )}
+          <ModelManager provider={provider} onChange={async () => { setProvider(await ProviderService.get(id)); await refreshProviders(); }} />
         </div>
       </div>
     </div>
