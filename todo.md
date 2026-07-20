@@ -1,7 +1,7 @@
 # TODO — Universal AI Endpoint Manager (V1)
 
 > Regenerated from `AI/tasks.md`. Tasks implemented in the app are checked (`[x]`).
-> V2/V3 backlogs excluded. M1-M9 implemented + automated smoke tests pass (`npm test`). Remaining: page transitions, future swipe action, and the manual Release Checklist gate (tracked in AI/plan.md).
+> V2/V3 backlogs excluded. M1-M9 implemented + automated smoke tests pass (`npm test`). Remaining: future swipe action and the manual Release Checklist gate (tracked in AI/plan.md).
 
 ## M1 — Milestone 1 - Project Foundation
 
@@ -31,7 +31,7 @@
 
 - [x] Bottom navigation
 - [x] Page routing
-- [ ] Page transitions
+- [x] Page transitions
 - [x] Header component
 - [x] Floating action button
 
@@ -247,4 +247,4 @@
 - [ ] Version tagged
 - [ ] Release notes written
 
-<!-- Implemented: 129/146 (Release Checklist excluded) -->
+<!-- Implemented: 130/146 (Release Checklist excluded) -->

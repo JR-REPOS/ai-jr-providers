@@ -6,6 +6,7 @@ import { ToastProvider } from '@context/ToastContext';
 import { ThemeProvider } from '@context/ThemeContext';
 import { App } from './App';
 import '@styles/global.css';
+import '@styles/transition.css';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
