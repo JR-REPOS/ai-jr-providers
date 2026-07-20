@@ -79,10 +79,8 @@ export const ImportExportService = {
       await SettingsService.update(json.settings);
     }
     if (json.chats && Array.isArray(json.chats)) {
-      const all = await ChatService.list();
-      const keys = new Set(all.map((c) => c.id));
       for (const c of json.chats) {
-        if (!keys.has(c.id)) await ChatService.create(c);
+        await ChatService.importChat(c);
       }
     }
     return { added, skipped };

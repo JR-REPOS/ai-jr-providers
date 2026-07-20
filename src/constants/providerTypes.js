@@ -1,7 +1,7 @@
 export const PROVIDER_TYPES = [
   { id: 'openai', label: 'OpenAI', defaultEndpoint: 'https://api.openai.com/v1', authHeader: 'Authorization', authPrefix: 'Bearer ' },
-  { id: 'anthropic', label: 'Anthropic', defaultEndpoint: 'https://api.anthropic.com/v1', authHeader: 'x-api-key', authPrefix: '' },
-  { id: 'gemini', label: 'Gemini', defaultEndpoint: 'https://generativelanguage.googleapis.com/v1beta', authHeader: 'Authorization', authPrefix: 'Bearer ' },
+  { id: 'anthropic', label: 'Anthropic', defaultEndpoint: 'https://api.anthropic.com/v1', authHeader: 'x-api-key', authPrefix: '', defaultHeaders: { 'anthropic-version': '2023-06-01' } },
+  { id: 'gemini', label: 'Gemini', defaultEndpoint: 'https://generativelanguage.googleapis.com/v1beta', authHeader: 'x-goog-api-key', authPrefix: '' },
   { id: 'openrouter', label: 'OpenRouter', defaultEndpoint: 'https://openrouter.ai/api/v1', authHeader: 'Authorization', authPrefix: 'Bearer ' },
   { id: 'groq', label: 'Groq', defaultEndpoint: 'https://api.groq.com/openai/v1', authHeader: 'Authorization', authPrefix: 'Bearer ' },
   { id: 'azure', label: 'Azure OpenAI', defaultEndpoint: 'https://YOUR_RESOURCE.openai.azure.com', authHeader: 'api-key', authPrefix: '' },

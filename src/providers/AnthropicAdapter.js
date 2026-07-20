@@ -35,6 +35,7 @@ export class AnthropicAdapter extends BaseAdapter {
     const { res } = await this.fetchWithTimeout('/messages', {
       method: 'POST',
       body: JSON.stringify(body),
+      signal: opts.signal,
     });
     if (!res.ok) {
       const text = await res.text();

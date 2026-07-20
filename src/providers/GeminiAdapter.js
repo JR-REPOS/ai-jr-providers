@@ -31,8 +31,11 @@ export class GeminiAdapter extends BaseAdapter {
       contents,
       generationConfig: { temperature: opts.temperature, maxOutputTokens: opts.maxTokens },
     };
-    const { res } = await this.fetchWithTimeout(`/models/${opts.model}:generateContent`);
-    // Note: Gemini adapter needs API key as query param in a full implementation.
+    const { res } = await this.fetchWithTimeout(`/models/${opts.model}:generateContent`, {
+      method: 'POST',
+      body: JSON.stringify(body),
+      signal: opts.signal,
+    });
     if (!res.ok) {
       const text = await res.text();
       throw new Error(`Chat failed (${res.status}): ${text}`);
