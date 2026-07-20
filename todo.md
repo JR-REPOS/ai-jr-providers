@@ -1,7 +1,7 @@
 # TODO — Universal AI Endpoint Manager (V1)
 
 > Regenerated from `AI/tasks.md`. Tasks implemented in the app are checked (`[x]`).
-> V2/V3 backlogs excluded. Last synced with code: M1–M3 complete, M4 connection tests done (error-handling polish pending).
+> V2/V3 backlogs excluded. Synced with code through M7 (Chat, Settings, Import/Export). M8 UI polish + M9 Testing remain.
 
 ## M1 — Milestone 1 - Project Foundation
 
@@ -33,7 +33,7 @@
 - [x] Page routing
 - [ ] Page transitions
 - [x] Header component
-- [ ] Floating action button
+- [x] Floating action button
 
 ## M2 — Milestone 2 - Provider Management
 
@@ -98,92 +98,92 @@
 
 ### Error Handling
 
-- [ ] Authentication errors
-- [ ] Network errors
-- [ ] Timeout errors
-- [ ] Invalid endpoint
-- [ ] Invalid model
-- [ ] Friendly messages
+- [x] Authentication errors
+- [x] Network errors
+- [x] Timeout errors
+- [x] Invalid endpoint
+- [x] Invalid model
+- [x] Friendly messages
 
 ## M5 — Milestone 5 - Chat
 
 ### Chat Screen
 
-- [ ] Provider selector
-- [ ] Model selector
-- [ ] Conversation area
-- [ ] Prompt input
-- [ ] Send button
+- [x] Provider selector
+- [x] Model selector
+- [x] Conversation area
+- [x] Prompt input
+- [x] Send button
 
 ### Chat Features
 
-- [ ] Streaming
-- [ ] Markdown rendering
-- [ ] Code blocks
-- [ ] Copy message
-- [ ] Auto scroll
-- [ ] Clear chat
+- [x] Streaming
+- [x] Markdown rendering
+- [x] Code blocks
+- [x] Copy message
+- [x] Auto scroll
+- [x] Clear chat
 
 ### Provider Integration
 
-- [ ] OpenAI
-- [ ] Anthropic
-- [ ] Gemini
-- [ ] OpenRouter
-- [ ] Groq
-- [ ] Ollama
-- [ ] LM Studio
-- [ ] Azure OpenAI
-- [ ] Generic OpenAI Compatible
+- [x] OpenAI
+- [x] Anthropic
+- [x] Gemini
+- [x] OpenRouter
+- [x] Groq
+- [x] Ollama
+- [x] LM Studio
+- [x] Azure OpenAI
+- [x] Generic OpenAI Compatible
 
 ## M6 — Milestone 6 - Settings
 
 ### General
 
-- [ ] Theme
-- [ ] Accent colour
-- [ ] Language
+- [x] Theme
+- [x] Accent colour
+- [x] Language
 
 ### Providers
 
-- [ ] Default provider
-- [ ] Default model
-- [ ] Auto fetch models
-- [ ] Auto test providers
+- [x] Default provider
+- [x] Default model
+- [x] Auto fetch models
+- [x] Auto test providers
 
 ### Chat
 
-- [ ] Temperature
-- [ ] Max tokens
-- [ ] Streaming toggle
+- [x] Temperature
+- [x] Max tokens
+- [x] Streaming toggle
 
 ### Storage
 
-- [ ] Import JSON
-- [ ] Export JSON
-- [ ] Backup
-- [ ] Restore
+- [x] Import JSON
+- [x] Export JSON
+- [x] Backup
+- [x] Restore
 
 ### About
 
-- [ ] Version
-- [ ] Licences
-- [ ] Changelog
+- [x] Version
+- [x] Licences
+- [x] Changelog
 
 ## M7 — Milestone 7 - Import / Export
 
 ### Import
 
-- [ ] JSON validation
-- [ ] Duplicate detection
-- [ ] Merge option
-- [ ] Replace option
+- [x] JSON validation
+- [x] Duplicate detection
+- [x] Merge option
+- [x] Replace option
 
 ### Export
 
-- [ ] Single provider
-- [ ] All providers
-- [ ] Pretty JSON
+- [x] Single provider
+- [x] All providers
+- [x] Pretty JSON
 
 ## M8 — Milestone 8 - UI Polish
 
@@ -268,4 +268,4 @@
 - [ ] Version tagged
 - [ ] Release notes written
 
-<!-- Implemented: 51/167 -->
+<!-- Implemented: 102/167 -->

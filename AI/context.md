@@ -468,18 +468,21 @@ The application is under active development. The codebase lives in `src/` (React
 
 ## Implemented (committed)
 
-- **M1 — Foundation**: project scaffold, path aliases, folder structure, global theme (dark/light), responsive layout with mobile safe-area, bottom navigation, routing, header.
-- **M2 — Provider Management**: full CRUD, duplicate, favourite, search, sort; provider form with all configured fields + validation; provider cards with status indicator, last tested, model display, and context menu.
+- **M1 — Foundation**: project scaffold, path aliases, folder structure, global theme (dark/light), responsive layout with mobile safe-area, bottom navigation, routing, header, FAB.
+- **M2 — Provider Management**: full CRUD, duplicate, favourite, search, sort; provider form with all configured fields + validation; provider cards with status indicator, last tested, model display, context menu.
 - **M3 — Model Management**: model discovery (fetch/parse/save/refresh) and manual model entry/edit/remove with ID validation and dedupe.
+- **M4 — Provider Testing**: connection tests (ping, key/model validation, latency, results display) via adapters; friendly error messages for network/timeout/auth/404/invalid endpoint.
+- **M5 — Chat**: ChatService with streaming (SSE) for OpenAI-compatible + Anthropic, Gemini support; ChatPage with provider/model selectors, markdown rendering, code blocks, copy, auto-scroll, clear/delete.
+- **M6 — Settings**: theme, accent colour, language, default provider/model, auto-fetch/auto-test, chat temperature/max tokens/streaming, import/export JSON, backup/restore, about.
+- **M7 — Import/Export**: ImportExportService — export all/single provider, JSON validation, duplicate detection, merge + replace, pretty JSON, backup/restore.
 
 ## In Progress / Partial
 
-- **M4 — Provider Testing**: connection tests (ping, key/model validation, latency, results display) are functional via the adapter layer; error-handling polish (friendly messages for network/timeout/invalid endpoint) remains.
-- **M6 — Settings**: theme, accent colour, and chat parameters are implemented; import/export, backup/restore, and about details are pending.
+- **M8 — UI Polish**: toasts, empty/error states, markdown styling, and loading states are present; a full responsive sweep and loading animations are still pending.
 
 ## Not Yet Started
 
-- M5 Chat (full UI), M7 Import/Export, M8 UI Polish, M9 Testing.
+- M9 Testing (functional/device/browser test matrix).
 
 ## Tracking
 

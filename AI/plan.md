@@ -364,15 +364,15 @@ This file should remain focused on the overall vision and roadmap.
 
 | Milestone | Status | Notes |
 |-----------|--------|-------|
-| M1 Project Foundation | ✅ Done | React + Vite scaffold, path aliases, folder structure, global theme (dark/light), responsive + safe-area, bottom nav + routing + header. FAB not yet added. |
-| M2 Provider Management | ✅ Done | ProviderService CRUD, duplicate, favourite, search, sort; full provider form (name/type/endpoint/key/orgId/headers/timeout/notes/validation); provider cards with status, last tested, model display, context menu. |
-| M3 Model Management | ✅ Done | ModelService (add/edit/remove, validate + dedupe); ModelManager UI for fetched + manual models; fetch/parse/save/refresh wired on ProviderDetailsPage. |
-| M4 Provider Testing | 🟡 Partial | Connection test (ping, validate key/model, latency, display results) works via adapters. Friendly error messages + network/timeout/endpoint error handling still to polish. |
-| M5 Chat | ⬜ Not started | Provider/chat adapters have `chat()` stubs; ChatPage is a placeholder. |
-| M6 Settings | 🟡 Partial | Theme, accent colour, chat temperature/max tokens implemented. Import/export JSON, backup/restore, about details pending. |
-| M7 Import / Export | ⬜ Not started | |
-| M8 UI Polish | ⬜ Not started | |
-| M9 Testing | ⬜ Not started | |
+| M1 Project Foundation | ✅ Done | React + Vite scaffold, path aliases, folder structure, global theme (dark/light), responsive + safe-area, bottom nav + routing + header + FAB. |
+| M2 Provider Management | ✅ Done | ProviderService CRUD, duplicate, favourite, search, sort; full provider form; provider cards with status, last tested, model display, context menu. |
+| M3 Model Management | ✅ Done | ModelService (add/edit/remove, validate + dedupe); ModelManager UI for fetched + manual models. |
+| M4 Provider Testing | ✅ Done | Connection test (ping, validate key/model, latency, results) via adapters; friendly error messages for network/timeout/auth/404/endpoint via `friendlyError`. |
+| M5 Chat | ✅ Done | ChatService with streaming (SSE) for OpenAI-compatible + Anthropic, Gemini support; ChatPage with provider/model selectors, markdown rendering, code blocks, copy, auto-scroll, clear/delete. |
+| M6 Settings | ✅ Done | Theme, accent colour, language, default provider/model, auto-fetch/auto-test flags, chat temperature/max tokens/streaming toggle, import/export JSON, backup/restore, about. |
+| M7 Import / Export | ✅ Done | ImportExportService: export all / single provider, JSON validation, duplicate detection, merge + replace strategies, pretty JSON, backup/restore. |
+| M8 UI Polish | 🟡 Partial | Toasts, empty/error states, markdown styling, loading/skeleton present; full responsive sweep + animations pending. |
+| M9 Testing | ⬜ Not started | Functional/device/browser test matrix not yet executed. |
 
 ## Architecture / Code Map
 

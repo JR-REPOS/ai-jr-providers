@@ -7,6 +7,7 @@ import { StatusDot } from '@components/common/StatusDot';
 import { Button } from '@components/common/Button';
 import { NotificationService } from '@services/NotificationService';
 import { formatLatency, formatRelativeTime } from '@utils/format';
+import { friendlyError } from '@utils/errors';
 import { getProviderType } from '@constants/providerTypes';
 import { ModelManager } from '@components/providers/ModelManager';
 
@@ -27,7 +28,7 @@ export function ProviderDetailsPage() {
       await ProviderService.testConnection(id);
       NotificationService.success('Connection OK');
     } catch (e) {
-      NotificationService.error(`Test failed: ${e.message}`);
+      NotificationService.error(friendlyError(e));
     } finally {
       setBusy(false);
       setProvider(await ProviderService.get(id));
@@ -41,7 +42,7 @@ export function ProviderDetailsPage() {
       const models = await ProviderService.fetchModels(id);
       NotificationService.success(`Fetched ${models.length} models`);
     } catch (e) {
-      NotificationService.error(`Fetch failed: ${e.message}`);
+      NotificationService.error(friendlyError(e));
     } finally {
       setBusy(false);
       setProvider(await ProviderService.get(id));
@@ -73,8 +74,10 @@ export function ProviderDetailsPage() {
           </div>
           <div style={{ marginTop: 10, color: 'var(--text-dim)', fontSize: 12 }}>
             Latency {formatLatency(provider.latency)} · last tested {formatRelativeTime(provider.lastTested)}
-            {provider.lastError && <div style={{ color: 'var(--danger)' }}>{provider.lastError}</div>}
           </div>
+          {provider.lastError && (
+            <div className="error-banner">{friendlyError(provider.lastError)}</div>
+          )}
         </div>
 
         <div className="card">
