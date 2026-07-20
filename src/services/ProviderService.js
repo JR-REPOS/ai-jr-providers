@@ -79,7 +79,7 @@ export const ProviderService = {
     return this.update(id, { favourite });
   },
 
-  async searchAndSort(providers, { query = '', sort = 'name', favouriteFirst = true } = {}) {
+  searchAndSort(providers, { query = '', sort = 'name', favouriteFirst = true } = {}) {
     let list = [...providers];
     const q = query.trim().toLowerCase();
     if (q) {
