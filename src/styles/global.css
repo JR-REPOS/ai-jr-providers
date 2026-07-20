@@ -183,3 +183,33 @@ button { font-family: inherit; }
 
 /* Error / empty states reused across pages */
 .error-banner { background: color-mix(in srgb, var(--danger) 15%, transparent); border: 1px solid var(--danger); color: var(--text); padding: 10px 12px; border-radius: 10px; margin-top: 10px; font-size: 13px; }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.toast {
+  animation: toast-in 0.22s ease;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.toast.leaving { opacity: 0; transform: translateY(-8px); }
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Desktop / larger screens: allow a wider, centered shell */
+@media (min-width: 720px) {
+  .app-shell { max-width: 720px; }
+  .modal { max-width: 560px; margin: 0 auto; border-radius: 18px; }
+}
+
+/* Small phones: tighten paddings, ensure tap targets >= 40px */
+@media (max-width: 380px) {
+  .header h1 { font-size: 16px; }
+  .btn { padding: 12px 14px; }
+  .bottom-nav a { font-size: 10px; }
+}
+
+.fade-in { animation: fade-in 0.25s ease; }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+
+.loading-screen { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 60vh; gap: 12px; color: var(--text-dim); }

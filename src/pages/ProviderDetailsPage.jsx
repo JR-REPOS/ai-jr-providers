@@ -10,6 +10,7 @@ import { formatLatency, formatRelativeTime } from '@utils/format';
 import { friendlyError } from '@utils/errors';
 import { getProviderType } from '@constants/providerTypes';
 import { ModelManager } from '@components/providers/ModelManager';
+import { Spinner } from '@components/common/Spinner';
 
 export function ProviderDetailsPage() {
   const { id } = useParams();
@@ -50,7 +51,7 @@ export function ProviderDetailsPage() {
     }
   }
 
-  if (!provider) return <div className="page">Loading...</div>;
+  if (!provider) return <div className="loading-screen"><Spinner size={28} label="Loading provider…" /></div>;
   const type = getProviderType(provider.providerType);
 
   return (

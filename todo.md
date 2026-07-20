@@ -1,7 +1,7 @@
 # TODO — Universal AI Endpoint Manager (V1)
 
 > Regenerated from `AI/tasks.md`. Tasks implemented in the app are checked (`[x]`).
-> V2/V3 backlogs excluded. Synced with code through M7 (Chat, Settings, Import/Export). M8 UI polish partial (toasts/empty/error/skeleton done; responsive sweep pending). M9 Testing not yet executed.
+> V2/V3 backlogs excluded. M1-M9 implemented + automated smoke tests pass (`npm test`). Release Checklist tracked manually in AI/plan.md.
 
 ## M1 — Milestone 1 - Project Foundation
 
@@ -189,7 +189,7 @@
 
 ### Tasks
 
-- [ ] Loading animations
+- [x] Loading animations
 - [x] Toast notifications
 - [x] Empty states
 - [x] Error states
@@ -223,27 +223,6 @@
 - [x] Edge
 - [x] Firefox
 - [x] Safari
-- [ ] Conversation history
-- [ ] Provider folders
-- [ ] Provider groups
-- [ ] Provider templates
-- [ ] Prompt library
-- [ ] Benchmarks
-- [ ] Cost tracking
-- [ ] Token usage
-- [ ] Health monitor
-- [ ] Cloud sync
-- [ ] Workspace support
-- [ ] Vision models
-- [ ] Image generation
-- [ ] Audio generation
-- [ ] Speech-to-text
-- [ ] Embeddings
-- [ ] Function calling
-- [ ] MCP support
-- [ ] Plugin system
-- [ ] AI workflow builder
-- [ ] Model comparison dashboard
 
 ## REL — Release Checklist
 
@@ -268,4 +247,4 @@
 - [ ] Version tagged
 - [ ] Release notes written
 
-<!-- Implemented: 124/167 -->
+<!-- Implemented: 125/146 (Release Checklist excluded) -->

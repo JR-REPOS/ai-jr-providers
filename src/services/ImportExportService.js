@@ -65,12 +65,12 @@ export const ImportExportService = {
       for (const p of existing) await ProviderService.remove(p.id);
     }
 
-    const byKey = new Map(existing.map((p) => [p.id, p]));
+    const existingIds = strategy === 'replace' ? new Set() : new Set(existing.map((p) => p.id));
     let added = 0;
     let skipped = 0;
     for (const raw of incoming) {
       const id = raw.id || uid('prov');
-      if (byKey.has(id)) { skipped += 1; continue; }
+      if (existingIds.has(id)) { skipped += 1; continue; }
       const { id: _id, createdAt, updatedAt, ...rest } = raw;
       await ProviderService.create({ ...rest, id, createdAt: createdAt || new Date().toISOString(), updatedAt: updatedAt || new Date().toISOString() });
       added += 1;

@@ -8,9 +8,10 @@ import { ProviderMenu } from '@components/providers/ProviderMenu';
 import { ProviderForm } from '@components/providers/ProviderForm';
 import { Input, Select } from '@components/common/Field';
 import { NotificationService } from '@services/NotificationService';
+import { Skeleton } from '@components/common/Spinner';
 
 export function ProvidersPage() {
-  const { providers, refreshProviders } = useApp();
+  const { providers, refreshProviders, loading } = useApp();
   const [params, setParams] = useSearchParams();
   const navigate = useNavigate();
   const [query, setQuery] = useState('');
@@ -74,7 +75,20 @@ export function ProvidersPage() {
           </Select>
         </div>
 
-        {visible.length === 0 ? (
+        {loading ? (
+          Array.from({ length: 4 }).map((_, i) => (
+            <div key={i} className="card" style={{ marginBottom: 12 }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                <Skeleton width={36} height={36} radius={18} />
+                <div style={{ flex: 1 }}>
+                  <Skeleton width="60%" height={14} />
+                  <div style={{ height: 6 }} />
+                  <Skeleton width="40%" height={10} />
+                </div>
+              </div>
+            </div>
+          ))
+        ) : visible.length === 0 ? (
           <div className="empty-state">No providers yet. Tap ＋ to add one.</div>
         ) : (
           visible.map((p) => (
