@@ -161,7 +161,15 @@ button { font-family: inherit; }
 @keyframes pulse { 0%,100% { opacity: .5; } 50% { opacity: 1; } }
 
 .modal-backdrop {
-  position: fixed; inset: 0; background: rgba(0,0,0,.55); display: grid; place-items: end center; z-index: 40;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,.55);
+  display: grid;
+  place-items: end center;
+  z-index: 40;
 }
 .modal {
   width: 100%; max-width: 640px; background: var(--bg); border-top-left-radius: 18px; border-top-right-radius: 18px;
