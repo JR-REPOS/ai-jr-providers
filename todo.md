@@ -1,7 +1,7 @@
 # TODO — Universal AI Endpoint Manager (V1)
 
 > Regenerated from `AI/tasks.md`. Tasks implemented in the app are checked (`[x]`).
-> V2/V3 backlogs excluded. M1-M9 implemented + automated smoke tests pass (`npm test`). Release Checklist tracked manually in AI/plan.md.
+> V2/V3 backlogs excluded. All V1 feature milestones (M1-M9) are implemented and `npm test` passes (20 smoke tests). The remaining unchecked items are: Puter.js install, ESLint/Prettier config, environment variables, page transitions, a rendered FAB, the future swipe action, and the manual Release Checklist gate (tracked in AI/plan.md).
 
 ## M1 — Milestone 1 - Project Foundation
 
