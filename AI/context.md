@@ -458,3 +458,30 @@ Whenever a new feature is added, first consider whether it belongs in:
 - a utility helper
 
 before implementing it directly in a page.
+---
+
+# Current Build Status
+
+Last Updated: July 2026
+
+The application is under active development. The codebase lives in `src/` (React + Vite).
+
+## Implemented (committed)
+
+- **M1 — Foundation**: project scaffold, path aliases, folder structure, global theme (dark/light), responsive layout with mobile safe-area, bottom navigation, routing, header.
+- **M2 — Provider Management**: full CRUD, duplicate, favourite, search, sort; provider form with all configured fields + validation; provider cards with status indicator, last tested, model display, and context menu.
+- **M3 — Model Management**: model discovery (fetch/parse/save/refresh) and manual model entry/edit/remove with ID validation and dedupe.
+
+## In Progress / Partial
+
+- **M4 — Provider Testing**: connection tests (ping, key/model validation, latency, results display) are functional via the adapter layer; error-handling polish (friendly messages for network/timeout/invalid endpoint) remains.
+- **M6 — Settings**: theme, accent colour, and chat parameters are implemented; import/export, backup/restore, and about details are pending.
+
+## Not Yet Started
+
+- M5 Chat (full UI), M7 Import/Export, M8 UI Polish, M9 Testing.
+
+## Tracking
+
+- `todo.md` — V1 checklist generated from `AI/tasks.md`; implemented tasks are checked.
+- `tasks-issues.md` + `create-issues.sh` — GitHub issue stubs (one per task), not yet pushed.

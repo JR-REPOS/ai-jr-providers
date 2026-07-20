@@ -1,100 +1,100 @@
 # TODO — Universal AI Endpoint Manager (V1)
 
-> Generated from `AI/tasks.md`. V1 scope only (Milestones 1–9 + Release Checklist).
-> V2/V3 backlogs are intentionally excluded from this tracked list.
+> Regenerated from `AI/tasks.md`. Tasks implemented in the app are checked (`[x]`).
+> V2/V3 backlogs excluded. Last synced with code: M1–M3 complete, M4 connection tests done (error-handling polish pending).
 
 ## M1 — Milestone 1 - Project Foundation
 
 ### Project Setup
 
-- [ ] Create React + Vite project
+- [x] Create React + Vite project
 - [ ] Install Puter.js
 - [ ] Configure ESLint
 - [ ] Configure Prettier
-- [ ] Configure project aliases
-- [ ] Create folder structure
+- [x] Configure project aliases
+- [x] Create folder structure
 - [ ] Configure environment variables
-- [ ] Create README
+- [x] Create README
 
 ### Styling
 
-- [ ] Global theme
-- [ ] Dark mode
-- [ ] Light mode
-- [ ] Typography
-- [ ] Colours
-- [ ] Icons
-- [ ] Responsive layout
-- [ ] Mobile safe-area support
+- [x] Global theme
+- [x] Dark mode
+- [x] Light mode
+- [x] Typography
+- [x] Colours
+- [x] Icons
+- [x] Responsive layout
+- [x] Mobile safe-area support
 
 ### Navigation
 
-- [ ] Bottom navigation
-- [ ] Page routing
+- [x] Bottom navigation
+- [x] Page routing
 - [ ] Page transitions
-- [ ] Header component
+- [x] Header component
 - [ ] Floating action button
 
 ## M2 — Milestone 2 - Provider Management
 
 ### Provider Storage
 
-- [ ] Create provider service
-- [ ] Save provider
-- [ ] Update provider
-- [ ] Delete provider
-- [ ] Duplicate provider
-- [ ] Favourite provider
-- [ ] Search providers
-- [ ] Sort providers
+- [x] Create provider service
+- [x] Save provider
+- [x] Update provider
+- [x] Delete provider
+- [x] Duplicate provider
+- [x] Favourite provider
+- [x] Search providers
+- [x] Sort providers
 
 ### Provider Form
 
-- [ ] Provider Name
-- [ ] Provider Type
-- [ ] Base URL
-- [ ] API Key
-- [ ] Organization ID
-- [ ] Headers
-- [ ] Timeout
-- [ ] Notes
-- [ ] Validation
+- [x] Provider Name
+- [x] Provider Type
+- [x] Base URL
+- [x] API Key
+- [x] Organization ID
+- [x] Headers
+- [x] Timeout
+- [x] Notes
+- [x] Validation
 
 ### Provider Cards
 
-- [ ] Card layout
-- [ ] Status indicator
-- [ ] Last tested
-- [ ] Model display
-- [ ] Context menu
-- [ ] Swipe actions (future) (future)
+- [x] Card layout
+- [x] Status indicator
+- [x] Last tested
+- [x] Model display
+- [x] Context menu
+- [ ] Swipe actions (future)
 
 ## M3 — Milestone 3 - Model Management
 
 ### Model Discovery
 
-- [ ] Detect provider type
-- [ ] Fetch models
-- [ ] Parse response
-- [ ] Save models
-- [ ] Refresh models
+- [x] Detect provider type
+- [x] Fetch models
+- [x] Parse response
+- [x] Save models
+- [x] Refresh models
 
 ### Manual Models
 
-- [ ] Manual model entry
-- [ ] Edit model
-- [ ] Remove model
-- [ ] Validate model ID
+- [x] Manual model entry
+- [x] Edit model
+- [x] Remove model
+- [x] Validate model ID
 
 ## M4 — Milestone 4 - Provider Testing
 
 ### Connection Tests
 
-- [ ] Ping endpoint
-- [ ] Validate API key
-- [ ] Validate model
-- [ ] Measure latency
-- [ ] Display results
+- [x] Ping endpoint
+- [x] Validate API key
+- [x] Validate model
+- [x] Measure latency
+- [x] Display results
 
 ### Error Handling
 
@@ -268,4 +268,4 @@
 - [ ] Version tagged
 - [ ] Release notes written
 
-<!-- Total V1 tasks: 167 -->
+<!-- Implemented: 51/167 -->

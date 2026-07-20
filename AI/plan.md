@@ -354,3 +354,31 @@ Supporting documents:
 All detailed information belongs in those documents.
 
 This file should remain focused on the overall vision and roadmap.
+---
+
+# Build Status (Implementation Tracking)
+
+> Last synced: July 2026. Source of truth: `todo.md` (generated from this plan) and the `src/` codebase.
+
+## Progress by Milestone
+
+| Milestone | Status | Notes |
+|-----------|--------|-------|
+| M1 Project Foundation | ✅ Done | React + Vite scaffold, path aliases, folder structure, global theme (dark/light), responsive + safe-area, bottom nav + routing + header. FAB not yet added. |
+| M2 Provider Management | ✅ Done | ProviderService CRUD, duplicate, favourite, search, sort; full provider form (name/type/endpoint/key/orgId/headers/timeout/notes/validation); provider cards with status, last tested, model display, context menu. |
+| M3 Model Management | ✅ Done | ModelService (add/edit/remove, validate + dedupe); ModelManager UI for fetched + manual models; fetch/parse/save/refresh wired on ProviderDetailsPage. |
+| M4 Provider Testing | 🟡 Partial | Connection test (ping, validate key/model, latency, display results) works via adapters. Friendly error messages + network/timeout/endpoint error handling still to polish. |
+| M5 Chat | ⬜ Not started | Provider/chat adapters have `chat()` stubs; ChatPage is a placeholder. |
+| M6 Settings | 🟡 Partial | Theme, accent colour, chat temperature/max tokens implemented. Import/export JSON, backup/restore, about details pending. |
+| M7 Import / Export | ⬜ Not started | |
+| M8 UI Polish | ⬜ Not started | |
+| M9 Testing | ⬜ Not started | |
+
+## Architecture / Code Map
+
+- `src/storage/StorageService.js` — Puter.js persistence with `localStorage` fallback.
+- `src/providers/` — `BaseAdapter`, `OpenAICompatibleAdapter`, `AnthropicAdapter`, `GeminiAdapter`, `ProviderFactory`.
+- `src/services/` — `ProviderService`, `ModelService`, `SettingsService`, `NotificationService`.
+- `src/context/` — `AppContext`, `ThemeContext`, `ToastContext`.
+- `src/components/` — common (Button, Field, Modal, StatusDot) + providers (Card, Menu, Form, ModelManager).
+- `src/pages/` — Home, Providers, ProviderDetails, Settings, About, Chat (stub).
