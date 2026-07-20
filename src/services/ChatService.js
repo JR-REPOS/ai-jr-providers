@@ -36,6 +36,14 @@ export const ChatService = {
     return chat;
   },
 
+  async importChat(chat) {
+    const all = await this.list();
+    if (all.some((c) => c.id === chat.id)) return null;
+    all.push(chat);
+    await StorageService.set(STORAGE_KEYS.chats, all);
+    return chat;
+  },
+
   async update(id, patch) {
     const all = await this.list();
     const idx = all.findIndex((c) => c.id === id);
@@ -69,18 +77,18 @@ export const ChatService = {
     const history = messages.map((m) => ({ role: m.role, content: m.content }));
 
     if (p.providerType === 'anthropic') {
-      const res = await adapter.chat(history, { model: chat.modelId, stream: true, temperature: chat.temperature, maxTokens: chat.maxTokens });
+      const res = await adapter.chat(history, { model: chat.modelId, stream: true, temperature: chat.temperature, maxTokens: chat.maxTokens, signal });
       const text = await streamSSE(res, onToken);
       assistantMsg.content = text;
     } else if (p.providerType === 'gemini') {
-      const res = await adapter.chat(history, { model: chat.modelId, temperature: chat.temperature, maxTokens: chat.maxTokens });
+      const res = await adapter.chat(history, { model: chat.modelId, temperature: chat.temperature, maxTokens: chat.maxTokens, signal });
       const data = await res.json();
       const text = data.candidates?.[0]?.content?.parts?.map((x) => x.text).join('') || '';
       onToken && onToken(text);
       assistantMsg.content = text;
     } else {
       // OpenAI-compatible
-      const res = await adapter.chat(history, { model: chat.modelId, stream: true, temperature: chat.temperature, maxTokens: chat.maxTokens });
+      const res = await adapter.chat(history, { model: chat.modelId, stream: true, temperature: chat.temperature, maxTokens: chat.maxTokens, signal });
       const text = await streamSSE(res, onToken);
       assistantMsg.content = text;
     }

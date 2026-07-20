@@ -48,6 +48,7 @@ export class OpenAICompatibleAdapter extends BaseAdapter {
     const { res } = await this.fetchWithTimeout('/chat/completions', {
       method: 'POST',
       body: JSON.stringify(body),
+      signal: opts.signal,
     });
     if (!res.ok) {
       const text = await res.text();

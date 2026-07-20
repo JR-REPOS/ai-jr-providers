@@ -14,9 +14,10 @@ export class BaseAdapter {
   }
 
   buildHeaders(extra = {}) {
-    const { authHeader, authPrefix } = this.typeConfig;
+    const { authHeader, authPrefix, defaultHeaders = {} } = this.typeConfig;
     const headers = {
       'Content-Type': 'application/json',
+      ...defaultHeaders,
       ...extra,
     };
     if (this.provider.apiKey) {
@@ -37,6 +38,11 @@ export class BaseAdapter {
     const controller = new AbortController();
     const timeout = (this.provider.timeout || 30) * 1000;
     const timer = setTimeout(() => controller.abort(), timeout);
+    const onAbort = () => controller.abort();
+    if (options.signal) {
+      if (options.signal.aborted) controller.abort();
+      else options.signal.addEventListener('abort', onAbort, { once: true });
+    }
     const start = performance.now();
     try {
       const res = await fetch(`${this.provider.endpoint.replace(/\/$/, '')}${path}`, {
@@ -48,6 +54,7 @@ export class BaseAdapter {
       return { res, latency };
     } finally {
       clearTimeout(timer);
+      options.signal?.removeEventListener('abort', onAbort);
     }
   }
 

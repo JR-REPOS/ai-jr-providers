@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Download } from 'lucide-react';
 import { useApp } from '@context/AppContext';
 import { SettingsService } from '@services/SettingsService';
@@ -12,6 +12,10 @@ import { useRef } from 'react';
 export function SettingsPage() {
   const { settings, setSettings } = useApp();
   const [local, setLocal] = useState(settings || {});
+
+  useEffect(() => {
+    if (settings) setLocal(settings);
+  }, [settings]);
 
   if (!settings) return <div className="page">Loading...</div>;
 
