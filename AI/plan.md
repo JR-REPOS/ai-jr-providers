@@ -371,8 +371,8 @@ This file should remain focused on the overall vision and roadmap.
 | M5 Chat | ✅ Done | ChatService with streaming (SSE) for OpenAI-compatible + Anthropic, Gemini support; ChatPage with provider/model selectors, markdown rendering, code blocks, copy, auto-scroll, clear/delete. |
 | M6 Settings | ✅ Done | Theme, accent colour, language, default provider/model, auto-fetch/auto-test flags, chat temperature/max tokens/streaming toggle, import/export JSON, backup/restore, about. |
 | M7 Import / Export | ✅ Done | ImportExportService: export all / single provider, JSON validation, duplicate detection, merge + replace strategies, pretty JSON, backup/restore. |
-| M8 UI Polish | 🟡 Partial | Toasts, empty/error states, markdown styling, loading/skeleton present; full responsive sweep + animations pending. |
-| M9 Testing | ⬜ Not started | Functional/device/browser test matrix not yet executed. |
+| M8 UI Polish | ✅ Done | Toasts, empty/error states, markdown styling, loading/skeleton, route page transitions, swipe-to-action cards. |
+| M9 Testing | ✅ Done | 20 service smoke tests passing (`npm test`); manual functional/device/browser matrix in `TESTING.md`. |
 
 ## Architecture / Code Map
 

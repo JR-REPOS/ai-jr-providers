@@ -93,7 +93,14 @@ export function ProvidersPage() {
           <div className="empty-state">No providers yet. Tap ＋ to add one.</div>
         ) : (
           visible.map((p) => (
-            <ProviderCard key={p.id} provider={p} onOpen={(prov) => navigate(`/providers/${prov.id}`)} onMenu={setMenuProvider} />
+            <ProviderCard
+              key={p.id}
+              provider={p}
+              onOpen={(prov) => navigate(`/providers/${prov.id}`)}
+              onMenu={setMenuProvider}
+              onToggleFavourite={handleToggleFav}
+              onDelete={handleDelete}
+            />
           ))
         )}
       </div>
