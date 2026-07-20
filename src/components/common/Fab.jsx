@@ -1,7 +1,8 @@
+import { createPortal } from 'react-dom';
 import { Plus } from 'lucide-react';
 
 export function Fab({ onClick, label = 'Add', ariaLabel = 'Add' }) {
-  return (
+  return createPortal(
     <button
       className="fab"
       onClick={onClick}
@@ -10,6 +11,7 @@ export function Fab({ onClick, label = 'Add', ariaLabel = 'Add' }) {
       style={{ display: 'grid', placeItems: 'center' }}
     >
       <Plus size={26} />
-    </button>
+    </button>,
+    document.body
   );
 }
