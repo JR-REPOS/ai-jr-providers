@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Eye, EyeOff } from 'lucide-react';
 import { Modal } from '@components/common/Modal';
 import { Field, Input, Textarea, Select } from '@components/common/Field';
 import { Button } from '@components/common/Button';
@@ -13,6 +14,7 @@ export function ProviderForm({ initial, onClose, onSave }) {
     ...initial,
   }));
   const [errors, setErrors] = useState({});
+  const [showApiKey, setShowApiKey] = useState(false);
 
   function set(field, value) {
     setForm((f) => {
@@ -47,7 +49,24 @@ export function ProviderForm({ initial, onClose, onSave }) {
           <Input value={form.endpoint} onChange={(e) => set('endpoint', e.target.value)} placeholder="https://api.openai.com/v1" />
         </Field>
         <Field label="API Key" error={errors.apiKey}>
-          <Input type="password" value={form.apiKey} onChange={(e) => set('apiKey', e.target.value)} placeholder="sk-..." />
+          <div style={{ position: 'relative' }}>
+            <Input
+              type={showApiKey ? 'text' : 'password'}
+              value={form.apiKey}
+              onChange={(e) => set('apiKey', e.target.value)}
+              placeholder="sk-..."
+              style={{ paddingRight: 40 }}
+            />
+            <button
+              type="button"
+              className="btn btn-icon btn-ghost"
+              onClick={() => setShowApiKey((v) => !v)}
+              aria-label={showApiKey ? 'Hide API key' : 'Show API key'}
+              style={{ position: 'absolute', right: 4, top: 4, color: 'var(--text-dim)' }}
+            >
+              {showApiKey ? <EyeOff size={18} /> : <Eye size={18} />}
+            </button>
+          </div>
         </Field>
         <Field label="Organization ID (optional)">
           <Input value={form.organizationId} onChange={(e) => set('organizationId', e.target.value)} />
